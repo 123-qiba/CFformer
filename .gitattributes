@@ -1,3 +1,4 @@
+*.pkl filter=lfs diff=lfs merge=lfs -text
 tol_data/TCGA.pkl filter=lfs diff=lfs merge=lfs -text
 tol_data/train.pkl filter=lfs diff=lfs merge=lfs -text
 tol_data/rna.pkl filter=lfs diff=lfs merge=lfs -text
